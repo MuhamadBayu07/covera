@@ -1,0 +1,277 @@
+﻿
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:435:                            "..."
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:436:                        } else if (dashboardData != null) {
+> app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:437:                            formatDashboardQuantity(availableQty)
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:438:                        } else {
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:439:                            "—"
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:440:                        },
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:441:                        description = "Stok siap digunakan",
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:442:                        ratio = availableRatio,
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:454:                            "..."
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:455:                        } else if (dashboardData != null) {
+> app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:456:                            formatDashboardQuantity(reinspectionQty)
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:457:                        } else {
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:458:                            "—"
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:459:                        },
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:460:                        description = "Perlu diperiksa lagi",
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:461:                        ratio = reinspectionRatio,
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:473:                            "..."
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:474:                        } else if (dashboardData != null) {
+> app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:475:                            formatDashboardQuantity(failedQty)
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:476:                        } else {
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:477:                            "—"
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:478:                        },
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:479:                        description = "Tidak lolos pemeriksaan",
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:480:                        ratio = failedRatio,
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:600:// =====================================================
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:601:
+> app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:602:private fun formatDashboardQuantity(value: Float): String {
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:603:    if (!value.isFinite()) return "0"
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:604:
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:605:    return if (value % 1f == 0f) {
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:606:        value.toLong().toString()
+  app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:607:    } else {
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:91:}
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:92:
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:93:private fun formatQuantity(value: Double): String {
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:94:    return String.format(Locale.US, "%.6f", value)
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:95:        .trimEnd('0')
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:96:        .trimEnd('.')
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:97:}
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:98:
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:183:                    id = it.id,
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:184:                    unitId = it.unitId,
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:185:                    conversionFactor = 
+formatQuantity(it.conversionFactor)
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:186:                )
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:187:            }
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:188:        )
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:189:    }
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:190:
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1072:
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1073:                                                    Text(
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1074:                                                        
+"${formatQuantity(alternateQuantity)} " +
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1075:                                                                
+"${selectedAlternate.symbol} = " +
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1076:                                                                
+"${formatQuantity(convertedAlternateStock)} " +
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1077:                                                                
+"${baseUnit?.symbol ?: "satuan utama"}",
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1078:                                                        
+fontSize = 15.sp,
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1079:                                                        
+fontWeight = FontWeight.Bold,
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1080:                                                        color = 
+colors.primary
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1081:                                                    )
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1467:
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1468:                                                    Text(
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1469:                                                        
+"${formatQuantity(enteredQuantity)} " +
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1470:                                                                
+"${selectedStockUnit.symbol} = " +
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1471:                                                                
+"${formatQuantity(convertedQuantity)} " +
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1472:                                                                
+"${baseUnit?.symbol ?: "satuan utama"}",
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1473:                                                        
+fontSize = 15.sp,
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1474:                                                        
+fontWeight = FontWeight.Bold,
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1475:                                                        color = 
+colors.primary
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1476:                                                    )
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1478:                                                    if 
+(row.unitId != selectedUnitId) {
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1479:                                                        Text(
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1480:                                                            
+"${formatQuantity(enteredQuantity)} × " +
+> app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1481:                                                                
+    "${formatQuantity(stockConversionFactor!!)} " +
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1482:                                                                
+    "${baseUnit?.symbol ?: ""} per " +
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1483:                                                                
+    "${selectedStockUnit.symbol}",
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1484:                                                            
+fontSize = 10.sp,
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1485:                                                            
+color = colors.onSurfaceVariant
+  app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1486:                                                        )
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:565:    return result.mapValues { (_, unitStocks) ->
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:566:        unitStocks.values.joinToString(" / ") { stock ->
+> app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:567:            "${formatStockNumber(stock.quantity)} ${stock.label}"
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:568:        }
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:569:    }
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:570:}
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:571:
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:572:/**
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:574: * Contoh: 50.000000 menjadi 50, dan 50.500000 menjadi 50.5.
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:575: */
+> app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:576:private fun formatStockNumber(value: Double): String {
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:577:    return java.math.BigDecimal.valueOf(value)
+> app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:578:        .stripTrailingZeros()
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:579:        .toPlainString()
+  app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:580:}
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:628:}
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:629:
+> app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:630:fun formatQuantity(value: Double): String {
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:631:    return if (value % 1.0 == 0.0) {
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:632:        value.toLong().toString()
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:633:    } else {
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:634:        String.format(Locale.US, "%.3f", value)
+  app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:635:            .trimEnd('0')
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1070:) {
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1071:    var inspectedQuantity by remember(batch.id) {
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1072:        mutableStateOf(formatQuantity(batch.quantity))
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1073:    }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1074:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1075:    var passedQuantity by remember(batch.id) { mutableStateOf("") }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1076:    var failedQuantity by remember(batch.id) { mutableStateOf("") }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1077:    var reinspectionQuantity by remember(batch.id) { mutableStateOf("") }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1200:                    modifier = Modifier.weight(1f),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1201:                    label = "Jumlah antrean",
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1202:                    value = "${formatQuantity(batch.quantity)} 
+$unitName",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1203:                    icon = "product"
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1204:                )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1205:            }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1206:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1207:            // DATA PEMERIKSAAN
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1345:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1346:                            Text(
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1347:                                "${formatQuantity(totalResults)} / 
+${inspectedQuantity.ifBlank { "0" }}",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1348:                                fontSize = 19.sp,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1349:                                fontWeight = FontWeight.ExtraBold,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1350:                                color = if (isTotalValid) {
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1351:                                    DetailGreen
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1352:                                } else {
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1708:                            modifier = Modifier.weight(1f),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1709:                            title = "Lolos",
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1710:                            value = 
+formatQuantity(inspection.passedQuantity),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1711:                            type = "pass",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1712:                            color = DetailGreen
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1713:                        )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1714:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1715:                        QCDetailSummaryCard(
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1716:                            modifier = Modifier.weight(1f),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1717:                            title = "Gagal",
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1718:                            value = 
+formatQuantity(inspection.failedQuantity),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1719:                            type = "fail",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1720:                            color = DetailRed
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1721:                        )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1722:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1723:                        QCDetailSummaryCard(
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1724:                            modifier = Modifier.weight(1f),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1725:                            title = "QC Ulang",
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1726:                            value = 
+formatQuantity(inspection.reinspectionQuantity),
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1727:                            type = "reinspection",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1728:                            color = DetailOrange
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1729:                        )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1730:                    }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1731:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1759:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1760:                            Text(
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1761:                                
+"${formatQuantity(inspection.inspectedQuantity)} $unitName",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1762:                                fontSize = 18.sp,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1763:                                fontWeight = FontWeight.ExtraBold,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1764:                                color = DetailText
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1765:                            )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1766:                        }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1813:                    QCDetailInfoRow(
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1814:                        "Jumlah diperiksa",
+> app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1815:                        "${formatQuantity(inspection.inspectedQuantity)} 
+$unitName",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1816:                        "product"
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1817:                    )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1818:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1819:                    QCDetailInfoRow(
+  app\src\main\java\com\example\copera\ui\screens\qc\QCDetailPage.kt:1820:                        "Gudang",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1166:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1167:            Text(
+> app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1168:                "Total: ${formatQuantity(group.totalQuantity)} 
+${group.unitSymbol ?: ""}",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1169:                fontSize = 9.sp,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1170:                color = QCOutMuted
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1171:            )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1172:        }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1173:    }
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1238:
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1239:                Text(
+> app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1240:                    "${formatQuantity(batch.quantity)} $unitName",
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1241:                    fontSize = 10.sp,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1242:                    color = QCOutRoseDark,
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1243:                    fontWeight = FontWeight.Bold
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1244:                )
+  app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:1245:
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:498:// =====================================================
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:499:
+> app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:500:private fun formatStockInDate(value: String?): String {
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:501:    if (value.isNullOrBlank()) return "-"
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:502:
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:503:    val input = value.trim()
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:504:
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInDetailScreen.kt:505:    val jakartaTimeZone = 
+TimeZone.getTimeZone("Asia/Jakarta")
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:141:    }
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:142:
+> app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:143:    fun formatQuantity(value: Double): String {
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:144:        return String.format(
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:145:            Locale.US,
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:146:            "%,.3f",
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:147:            value
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:148:        ).trimEnd('0').trimEnd('.')
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:506:
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:507:                                Text(
+> app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:508:                                    "1 ${selectedUnit.symbol} = 
+${formatQuantity(conversionFactor)} ${baseUnit.symbol}",
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:509:                                    fontSize = 12.sp,
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:510:                                    fontWeight = FontWeight.SemiBold,
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:511:                                    color = InText
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:512:                                )
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:513:                            }
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:676:
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:677:                                Text(
+> app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:678:                                    
+"${formatQuantity(convertedQuantity)} ${baseUnit.symbol}",
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:679:                                    fontSize = 18.sp,
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:680:                                    fontWeight = FontWeight.Bold,
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:681:                                    color = InText
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:682:                                )
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:683:
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:684:                                if (selectedUnitId != 
+selectedProduct?.unitId) {
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:685:                                    Text(
+> app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:686:                                        
+"${formatQuantity(parsedQuantity ?: 0.0)} ${selectedUnit.symbol} × ${formatQuantity(conversionFactor)}",
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:687:                                        fontSize = 10.sp,
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:688:                                        color = InMuted
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:689:                                    )
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:690:                                }
+  app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:691:                            }
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:41:import com.example.copera.data.repository.WarehouseRepository
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:42:import kotlinx.coroutines.launch
+> app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:43:import java.text.DecimalFormat
+> app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:44:import java.text.DecimalFormatSymbols
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:45:import java.util.Locale
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:46:
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:47:// ============================================================
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:48:// COPERA PASTEL GALAXY - ADAPTIVE THEME
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:49:// ============================================================
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1977:) {
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1978:    val formattedQuantity = remember(quantity) {
+> app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1979:        val symbols = DecimalFormatSymbols(Locale("id", 
+"ID"))
+> app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1980:        DecimalFormat("#,##0.###", symbols).format(quantity)
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1981:    }
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1982:
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1983:    Surface(
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1984:        modifier = modifier,
+  app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1985:        color = background,
+
+

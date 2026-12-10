@@ -1,0 +1,28 @@
+
+# Laravel
+/backend/.env
+/backend/.env.*
+!/backend/.env.example
+/backend/vendor/
+/backend/node_modules/
+
+# Laravel generated files
+/backend/storage/logs/*
+!/backend/storage/logs/.gitignore
+/backend/bootstrap/cache/*.php
+
+# Android Gradle and build
+/android/.gradle/
+/android/**/build/
+/android/.kotlin/
+/android/local.properties
+/android/.idea/
+/android/**/*.iml
+
+# Sensitive signing files
+*.jks
+*.keystore
+
+# Operating system
+Thumbs.db
+.DS_Store

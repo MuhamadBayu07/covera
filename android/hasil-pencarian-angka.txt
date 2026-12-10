@@ -1,0 +1,149 @@
+﻿
+app\src\main\java\com\example\copera\data\model\DashboardModels.kt:34:    val awaitingQc: Double,
+app\src\main\java\com\example\copera\data\model\DashboardModels.kt:39:    val available: Double,
+app\src\main\java\com\example\copera\data\model\DashboardModels.kt:41:    val failed: Double,
+app\src\main\java\com\example\copera\data\model\DashboardModels.kt:43:    val reinspection: Double,
+app\src\main\java\com\example\copera\data\model\DashboardModels.kt:63:    val totalQuantity: Double = 0.0
+app\src\main\java\com\example\copera\data\model\ProductModels.kt:155:    val conversionFactor: Double,
+app\src\main\java\com\example\copera\data\model\ProductModels.kt:178:    val conversionFactor: Double
+app\src\main\java\com\example\copera\data\model\ProductModels.kt:255:    val quantity: Double
+app\src\main\java\com\example\copera\data\model\QCModels.kt:22:    val inspectedQuantity: Double,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:25:    val passedQuantity: Double,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:28:    val failedQuantity: Double,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:31:    val reinspectionQuantity: Double,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:88:    val totalQuantity: Double = 0.0
+app\src\main\java\com\example\copera\data\model\QCModels.kt:153:    val quantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:296:    val inspectedQuantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:299:    val passedQuantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:302:    val failedQuantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\QCModels.kt:305:    val reinspectionQuantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:34:    val physicalQuantity: Double
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:87:    val system_quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:88:    val physical_quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:89:    val difference_quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:91:    val conversion_factor: Double,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:92:    val base_system_quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:93:    val base_physical_quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockAdjustmentModels.kt:94:    val base_difference_quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockInModels.kt:30:    val quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockInModels.kt:33:    val conversionFactor: Double = 1.0
+app\src\main\java\com\example\copera\data\model\StockInModels.kt:91:    val quantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\StockInModels.kt:94:    val conversionFactor: Double = 1.0,
+app\src\main\java\com\example\copera\data\model\StockInModels.kt:97:    val baseQuantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\StockMovement.kt:44:    val quantity: Double,
+app\src\main\java\com\example\copera\data\model\StockOutModels.kt:30:    val quantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\StockOutModels.kt:129:    val quantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\StockOutModels.kt:130:    val conversion_factor: Double = 1.0,
+app\src\main\java\com\example\copera\data\model\StockOutModels.kt:131:    val base_quantity: Double = 0.0,
+app\src\main\java\com\example\copera\data\model\StockOutModels.kt:157:    val quantity: Double
+app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:289:                    categoryId = 
+textPart(request.categoryId.toString()),
+app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:290:                    unitId = textPart(request.unitId.toString()),
+app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:303:                    categoryId = 
+textPart(request.categoryId.toString()),
+app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:304:                    unitId = textPart(request.unitId.toString()),
+app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:365:                categoryId = textPart(request.categoryId.toString()),
+app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:366:                unitId = textPart(request.unitId.toString()),
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:93:private fun formatQuantity(value: Double): String {
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:185:                    conversionFactor = 
+it.conversionFactor.toString()
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:287:            val factor = it.conversionFactor.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:344:                        (it.quantity.toDoubleOrNull() ?: 0.0) <= 
+0.0
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:876:                                        
+draft.conversionFactor.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:879:                                        
+alternateStockQuantity.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1248:                                        
+}?.conversionFactor?.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1251:                                    val enteredQuantity = 
+row.quantity.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:1662:                                                    quantity = 
+it.quantity.toDouble()
+app\src\main\java\com\example\copera\ui\screens\products\ProductGalaxyIcons.kt:833:                val x = 50f + 
+kotlin.math.cos(radians).toFloat() * 39f
+app\src\main\java\com\example\copera\ui\screens\products\ProductGalaxyIcons.kt:834:                val y = 50f + 
+kotlin.math.sin(radians).toFloat() * 39f
+app\src\main\java\com\example\copera\ui\screens\products\ProductGalaxyIcons.kt:967:    radius: Float
+app\src\main\java\com\example\copera\ui\screens\products\ProductsListPage.kt:180:                            value = products.size.toString(),
+app\src\main\java\com\example\copera\ui\screens\products\ProductsListPage.kt:191:                            value = products.count { it.isActive 
+}.toString(),
+app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:308:                                    
+draft.conversionFactor.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:366:                                        
+draft.conversionFactor.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:525:        var quantity: Double
+app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:540:        val unitKey = stockUnit?.id?.toString()
+app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:576:private fun formatStockNumber(value: Double): String {
+app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:624:fun parseQCNumber(value: String): Double? {
+app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:627:        .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:630:fun formatQuantity(value: Double): String {
+app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:632:        value.toLong().toString()
+app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:598:                                row.joinToString("-") { it.unitId.toString() }
+app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:986:                                row.joinToString("-") { it.id.toString() }
+app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:881:                            if (isLoading) "..." 
+else totalAdjustments.toString(),
+app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:1736:                                        
+.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:1965:                                .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:2000:                                        
+.toDoubleOrNull() == null ->
+app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:2005:                                        
+.toDoubleOrNull()!! < 0 ->
+app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:2048:                                    
+.toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:131:        .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:143:    fun formatQuantity(value: Double): String {
+app\src\main\java\com\example\copera\ui\screens\stockins\StockInForm.kt:742:                        .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockins\StockInsScreen.kt:356:                            totalTransactions.toString()
+app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutForm.kt:769:                                .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutForm.kt:802:                                    .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutForm.kt:863:                                    .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutHelper.kt:188:internal fun parseStockOutQuantity(value: String): Double? {
+app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutHelper.kt:192:        .toDoubleOrNull()
+app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutsScreen.kt:276:                                totalTransactions.toString()
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:43:import java.text.DecimalFormat
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:44:import java.text.DecimalFormatSymbols
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:151:    val statusQuantities: Map<String, Double>
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:725:                                value = 
+warehouses.size.toString(),
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:733:                                value = warehouses.count { 
+it.isActive }.toString(),
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1482:                                    
+it.quantity.toDoubleOrNull() ?: 0.0
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1973:    quantity: Double,
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1979:        val symbols = DecimalFormatSymbols(Locale("id", "ID"))
+app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:1980:        DecimalFormat("#,##0.###", symbols).format(quantity)
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:5:import androidx.compose.animation.core.animateFloat
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:6:import androidx.compose.animation.core.animateFloatAsState
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:192:        dashboardData != null -> dashboardData!!.totalProducts.toString()
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:198:        dashboardData != null -> dashboardData!!.totalWarehouses.toString()
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:205:            dashboardData!!.todayTransactions.stockIn.toString()
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:212:            dashboardData!!.todayTransactions.stockOut.toString()
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:223:        ?.toString()?.toFloatOrNull() ?: 0f
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:226:        ?.toString()?.toFloatOrNull() ?: 0f
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:229:        ?.toString()?.toFloatOrNull() ?: 0f
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:232:        ?.toString()?.toFloatOrNull() ?: 0f
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:251:        (awaitingQcBatchCount.toFloat() / totalQcBatchCount.toFloat())
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:283:    fun stockRatio(value: Float): Float {
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:602:private fun formatDashboardQuantity(value: Float): String {
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:606:        value.toLong().toString()
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:608:        value.toString().trimEnd('0').trimEnd('.')
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:748:                                text = totalActivities.toString(),
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:829:            val progress = (value.toFloat() / chartMax.toFloat())
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:832:            val animatedProgress by animateFloatAsState(
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:871:                            text = value.toString(),
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:941:    ratio: Float,
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:948:    val animatedRatio by animateFloatAsState(
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:1060:    ratio: Float,
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:1070:    val animatedRatio by animateFloatAsState(
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:1162:    ratio: Float,
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:1390:    val circleOne = infiniteTransition.animateFloat(
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:1403:    val circleTwo = infiniteTransition.animateFloat(
+app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:1416:    val circleThree = infiniteTransition.animateFloat(
+app\src\main\java\com\example\copera\ui\screens\SplashScreen.kt:4:import androidx.compose.animation.core.animateFloatAsState
+app\src\main\java\com\example\copera\ui\screens\SplashScreen.kt:50:    val logoAlpha by animateFloatAsState(
+app\src\main\java\com\example\copera\ui\screens\SplashScreen.kt:56:    val logoScale by animateFloatAsState(
+app\src\main\java\com\example\copera\ui\screens\SplashScreen.kt:62:    val taglineAlpha by animateFloatAsState(
+
+

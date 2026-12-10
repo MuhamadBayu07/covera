@@ -1,0 +1,30 @@
+﻿C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:289 categoryId = textPart(request.categoryId.toString()),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:290 unitId = textPart(request.unitId.toString()),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:303 categoryId = textPart(request.categoryId.toString()),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:304 unitId = textPart(request.unitId.toString()),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:365 categoryId = textPart(request.categoryId.toString()),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\data\repository\ProductRepository.kt:366 unitId = textPart(request.unitId.toString()),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:192 dashboardData != null -> dashboardData!!.totalProducts.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:198 dashboardData != null -> dashboardData!!.totalWarehouses.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:205 dashboardData!!.todayTransactions.stockIn.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:212 dashboardData!!.todayTransactions.stockOut.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:223 ?.toString()?.toFloatOrNull() ?: 0f
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:226 ?.toString()?.toFloatOrNull() ?: 0f
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:229 ?.toString()?.toFloatOrNull() ?: 0f
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:232 ?.toString()?.toFloatOrNull() ?: 0f
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:606 value.toLong().toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:608 value.toString().trimEnd('0').trimEnd('.')
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:748 text = totalActivities.toString(),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\DashboardScreen.kt:871 text = value.toString(),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\products\ProductFormPage.kt:185 conversionFactor = it.conversionFactor.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\products\ProductsListPage.kt:180 value = products.size.toString(),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\products\ProductsListPage.kt:191 value = products.count { it.isActive }.toString(),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\products\ProductsScreen.kt:540 val unitKey = stockUnit?.id?.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\qc\QCComponents.kt:632 value.toLong().toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:598 row.joinToString("-") { it.unitId.toString() }
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\qc\QCListPage.kt:986 row.joinToString("-") { it.id.toString() }
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\stockadjustments\StockAdjustmentsScreen.kt:881 if (isLoading) "..." else totalAdjustments.toString(),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\stockins\StockInsScreen.kt:356 totalTransactions.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\stockouts\StockOutsScreen.kt:276 totalTransactions.toString()
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:725 value = warehouses.size.toString(),
+C:\Users\Aderiana\AndroidStudioProjects\COPERA2\app\src\main\java\com\example\copera\ui\screens\warehouses\WarehousesScreen.kt:733 value = warehouses.count { it.isActive }.toString(),
